@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Multiplex Seat Booking</title>
+</head>
+<body>
+
+    <h1> Multiplex Seat Booking</h1>
+
+    <script>
+
+        console.log("Multiplex Seat Booking");
+        console.log("======================");
+
+let totalSeats = 50;
+let booked = 0;
+let available = 0;
+
+let bookedSeats = [2, 5, 8, 10, 15, 20, 25, 30, 40, 45];
+
+for (let i = 1; i <= totalSeats; i++) {
+
+    if (bookedSeats.includes(i)) {
+        console.log("Seat " + i + " - Booked");
+        booked++;
+    }
+
+    else {
+        console.log("Seat " + i + " - Available");
+        available++;
+    }
+}
+
+console.log("======================");
+console.log("Total Seats = " + totalSeats);
+console.log("Booked Seats = " + booked);
+console.log("Available Seats = " + available);
+
+alert("Available Seats = " + available);
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Discount Calculator</title>
+</head>
+<body>
+
+    <h1>E-Commerce Discount Calculator</h1>
+
+    <script>
+
+        console.log("E-Commerce Discount Calculator");
+        console.log("==============================");
+
+        let totalProducts = Number(prompt("Enter Number of Products"));
+
+        let subtotal = 0;
+        let discount = 0;
+        let grandTotal = 0;
+
+for (let i = 1; i <= totalProducts; i++) {
+
+    let productName = prompt("Enter Product Name");
+
+    let price = Number(prompt("Enter Product Price"));
+
+    let quantity = Number(prompt("Enter Product Quantity"));
+
+    if (isNaN(price) || isNaN(quantity) ||
+        price <= 0 || quantity <= 0) {
+
+        alert("Invalid Price or Quantity");
+
+        i--;
+        continue;
+    }
+
+    let amount = price * quantity;
+
+    subtotal = subtotal + amount;
+
+    console.log("Product Name = " + productName);
+    console.log("Price = " + price);
+    console.log("Quantity = " + quantity);
+    console.log("Amount = " + amount);
+}
+
+    if (subtotal >= 20000) {
+        discount = subtotal * 15 / 100;
+    }
+
+    else if (subtotal >= 10000) {
+        discount = subtotal * 10 / 100;
+    }
+
+    else if (subtotal >= 5000) {
+        discount = subtotal * 5 / 100;
+    }
+
+    else {
+        discount = 0;
+    }
+
+    grandTotal = subtotal - discount;
+
+    console.log("Subtotal = Rs. " + subtotal);
+    console.log("Discount = Rs. " + discount);
+    console.log("Grand Total = Rs. " + grandTotal);
+
+    alert("Grand Total = Rs. " + grandTotal);
+
+    </script>
+
+</body>
+</html>

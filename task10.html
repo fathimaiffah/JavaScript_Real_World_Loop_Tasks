@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warehouse Stock Audit</title>
+</head>
+<body>
+
+    <h1>Warehouse Stock Audit</h1>
+
+    <script>
+
+        console.log("Warehouse Stock Audit");
+        console.log("=====================");
+
+        let totalProducts = 5;
+        let totalQuantity = 0;
+        let lowStock = 0;
+        let minimumStock = 10;
+
+ for (let i = 1; i <= totalProducts; i++) {
+
+        let productName = prompt("Enter Product Name");
+
+        let quantity = Number(prompt("Enter Product Quantity"));
+
+    if (isNaN(quantity) || quantity < 0) {
+
+        alert("Invalid Quantity");
+        i--;
+        continue;
+    }
+
+    totalQuantity = totalQuantity + quantity;
+
+    if (quantity == 0) {
+
+        console.log(productName + " - Out of Stock");
+        alert(productName + " is Out of Stock");
+
+        lowStock++;
+    }
+
+    else if (quantity < minimumStock) {
+
+        console.log(productName + " - Low Stock");
+        alert(productName + " has Low Stock");
+
+        lowStock++;
+    }
+
+    else {
+            console.log(productName + " - Stock Available");
+        }
+
+        console.log("Quantity = " + quantity);
+    }
+
+        console.log("Total Quantity = " + totalQuantity);
+        console.log("Low Stock Products = " + lowStock);
+
+    alert("Total Stock Quantity = " + totalQuantity);
+
+    </script>
+
+</body>
+</html>

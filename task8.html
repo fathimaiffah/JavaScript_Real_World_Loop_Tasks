@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Order Tracking</title>
+</head>
+<body>
+
+    <h1>Online Order Tracking</h1>
+
+    <script>
+
+        console.log("Online Order Tracking");
+        console.log("=====================");
+
+        let orderId = prompt("Enter Order ID");
+        let status = 1;
+
+do {
+    if (status == 1) {
+        alert("Order Placed");
+        console.log("Order Placed");
+    }
+
+    else if (status == 2) {
+        alert("Order Confirmed");
+        console.log("Order Confirmed");
+    }
+
+    else if (status == 3) {
+        alert("Order Packed");
+        console.log("Order Packed");
+    }
+
+    else if (status == 4) {
+        alert("Order Shipped");
+        console.log("Order Shipped");
+    }
+
+    else if (status == 5) {
+        alert("Out for Delivery");
+        console.log("Out for Delivery");
+    }
+
+    else {
+        alert("Order Delivered");
+        console.log("Order Delivered");
+        break;
+    }
+
+    status++;
+
+    } while (status <= 6);
+
+    console.log("Order ID = " + orderId);
+    alert("Thank You for Shopping");
+
+    </script>
+
+</body>
+</html>

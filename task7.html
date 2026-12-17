@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payroll Processing</title>
+</head>
+<body>
+
+    <h1>Payroll Processing</h1>
+
+    <script>
+
+        console.log("Payroll Processing");
+        console.log("==================");
+
+        let totalEmployees = 5;
+        let totalExpense = 0;
+        let activeCount = 0;
+        let inactiveCount = 0;
+
+for (let i = 1; i <= totalEmployees; i++) {
+
+    let employeeName = prompt("Enter Employee Name");
+
+    let status = prompt("Enter active or inactive");
+
+    if (status == "inactive") {
+
+        console.log(employeeName + " - Inactive");
+
+        inactiveCount++;
+        continue;
+    }
+
+    if (status != "active") {
+        alert("Invalid Status");
+        i--;
+        continue;
+    }
+
+    let salary = Number(prompt("Enter Employee Salary"));
+
+    if (isNaN(salary) || salary <= 0) {
+        alert("Invalid Salary");
+        i--;
+        continue;
+    }
+
+    totalExpense = totalExpense + salary;
+    activeCount++;
+
+    console.log("Employee Name = " + employeeName);
+    console.log("Salary = Rs. " + salary);
+}
+
+    console.log("Active Employees = " + activeCount);
+    console.log("Inactive Employees = " + inactiveCount);
+    console.log("Total Expense = Rs. " + totalExpense);
+
+    alert("Total Salary Expense = Rs. " + totalExpense);
+
+    </script>
+
+</body>
+</html>

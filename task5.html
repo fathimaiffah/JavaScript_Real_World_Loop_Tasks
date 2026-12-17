@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Marks Entry</title>
+</head>
+<body>
+
+    <h1>School Marks Entry</h1>
+
+    <script>
+
+        console.log("School Marks Entry");
+        console.log("==================");
+
+        let totalStudents = 10;
+        let totalMarks = 0;
+        let passCount = 0;
+        let failCount = 0;
+
+for (let i = 1; i <= totalStudents; i++) {
+
+    let input = prompt("Enter Student " + i + " Marks");
+    let marks = Number(input);
+
+    if (input == null || input.trim() == "" ||
+        isNaN(marks) || marks < 0 || marks > 100) {
+
+        alert("Enter Valid Marks");
+        i--;
+        continue;
+    }
+
+    totalMarks = totalMarks + marks;
+
+    if (marks >= 50) {
+        console.log("Student " + i + " - " + marks + " Pass");
+        passCount++;
+    }
+
+    else {
+        console.log("Student " + i + " - " + marks + " Fail");
+        failCount++;
+    }
+}
+
+        let average = totalMarks / totalStudents;
+
+        console.log("Total Marks = " + totalMarks);
+        console.log("Average = " + average);
+        console.log("Pass Count = " + passCount);
+        console.log("Fail Count = " + failCount);
+
+       alert("Average Marks = " + average);
+
+    </script>
+
+</body>
+</html>

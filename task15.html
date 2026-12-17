@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Server Health Monitoring</title>
+</head>
+<body>
+
+    <h1>Server Health Monitoring</h1>
+
+    <script>
+
+        console.log("Server Health Monitoring");
+        console.log("========================");
+
+        let serverStatus = "online";
+        let checkCount = 0;
+
+while (serverStatus == "online") {
+
+    serverStatus = prompt("Enter Server Status online or offline");
+
+    if (serverStatus == null) {
+        alert("Monitoring Stopped");
+        break;
+    }
+
+    if (serverStatus == "online") {
+
+        checkCount++;
+
+        console.log("Server is Online");
+        alert("Server is Running Successfully");
+    }
+
+    else if (serverStatus == "offline") {
+
+        checkCount++;
+
+        console.log("Server is Offline");
+        alert("Server is Down");
+
+        break;
+    }
+
+    else {
+
+        alert("Invalid Server Status");
+
+        serverStatus = "online";
+    }
+}
+
+    console.log("Total Server Checks = " + checkCount);
+
+    </script>
+
+</body>
+</html>

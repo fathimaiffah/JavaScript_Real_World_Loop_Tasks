@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exam Result Processing</title>
+</head>
+<body>
+
+    <h1>Exam Result Processing</h1>
+
+    <script>
+
+        console.log("Exam Result Processing");
+        console.log("======================");
+
+        let totalStudents = 10;
+        let passCount = 0;
+        let failCount = 0;
+        let highestMarks = 0;
+        let lowestMarks = 100;
+
+for (let i = 1; i <= totalStudents; i++) {
+
+    let input = prompt("Enter Student " + i + " Marks");
+
+    let marks = Number(input);
+
+    if (input == null || input.trim() == "" ||
+        isNaN(marks) || marks < 0 || marks > 100) {
+
+        alert("Invalid Marks");
+
+        i--;
+        continue;
+    }
+
+    if (marks >= 50) {
+
+        console.log("Student " + i + " - Pass");
+
+        passCount++;
+    }
+
+    else {
+
+        console.log("Student " + i + " - Fail");
+
+        failCount++;
+    }
+
+    if (marks > highestMarks) {
+        highestMarks = marks;
+    }
+
+    if (marks < lowestMarks) {
+        lowestMarks = marks;
+        }
+    }
+
+    console.log("Pass Count = " + passCount);
+    console.log("Fail Count = " + failCount);
+    console.log("Highest Marks = " + highestMarks);
+    console.log("Lowest Marks = " + lowestMarks);
+
+    alert("Highest Marks = " + highestMarks +
+        "\nLowest Marks = " + lowestMarks);
+
+    </script>
+
+</body>
+</html>

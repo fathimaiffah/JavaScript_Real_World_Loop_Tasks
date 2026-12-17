@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monthly Loan EMI Reminder</title>
+</head>
+<body>
+
+    <h1>Monthly Loan EMI Reminder</h1>
+
+    <script>
+
+        console.log("Monthly Loan EMI Reminder");
+        console.log("=========================");
+
+        let customerName = prompt("Enter Customer Name");
+        let emiAmount = Number(prompt("Enter Monthly EMI Amount"));
+        let totalMonths = 12;
+        let totalAmount = 0;
+
+if (isNaN(emiAmount) || emiAmount <= 0) {
+
+    alert("Invalid EMI Amount");
+}
+
+else {
+
+    for (let i = 1; i <= totalMonths; i++) {
+
+        alert("Dear " + customerName +
+              "\nMonth " + i +
+              "\nPlease Pay Your EMI Rs. " + emiAmount);
+
+        console.log("Month = " + i);
+        console.log("EMI Amount = Rs. " + emiAmount);
+
+        totalAmount = totalAmount + emiAmount;
+    }
+
+        console.log("Total Months = " + totalMonths);
+        console.log("Total EMI Amount = Rs. " + totalAmount);
+
+        alert("Total EMI Amount = Rs. " + totalAmount);
+    }
+
+    </script>
+
+</body>
+</html>

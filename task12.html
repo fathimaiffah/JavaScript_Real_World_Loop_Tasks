@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object Property Inspection</title>
+</head>
+<body>
+
+    <h1>Object Property Inspectionl</h1>
+
+    <script>
+
+        console.log("Object Property Inspection");
+        console.log("==========================");
+
+        let student = {
+            name: "Kumar",
+            age: 20,
+            course: "Full Stack Development",
+            city: "Colombo",
+            marks: 85
+        };
+
+        console.log("Object Keys");
+        console.log("===========");
+
+        for (let key in student) {
+
+            console.log(key);
+        }
+
+        console.log("Object Values");
+        console.log("=============");
+
+        for (let key in student) {
+
+            console.log(student[key]);
+        }
+
+        console.log("Key Value Pairs");
+        console.log("===============");
+
+        for (let key in student) {
+
+            console.log(key + " = " + student[key]);
+        }
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File Upload Validation</title>
+</head>
+<body>
+
+    <h1>File Upload Validation</h1>
+
+    <script>
+
+        console.log("File Upload Validation");
+        console.log("======================");
+
+        let totalFiles = Number(prompt("Enter Number of Files"));
+        let maximumSize = 5;
+        let accepted = 0;
+        let rejected = 0;
+
+for (let i = 1; i <= totalFiles; i++) {
+
+    let fileName = prompt("Enter File Name");
+
+    let fileSize = Number(prompt("Enter File Size in MB"));
+
+    if (isNaN(fileSize) || fileSize <= 0) {
+
+        alert("Invalid File Size");
+        i--;
+        continue;
+    }
+
+    else if (fileSize > maximumSize) {
+
+        alert("File Rejected. Maximum Size is 5MB");
+
+        console.log(fileName + " - Rejected");
+        rejected++;
+    }
+
+    else {
+        alert("File Accepted");
+
+        console.log(fileName + " - Accepted");
+        accepted++;
+    }
+}
+
+    console.log("Total Files = " + totalFiles);
+    console.log("Accepted Files = " + accepted);
+    console.log("Rejected Files = " + rejected);
+
+    </script>
+
+</body>
+</html>

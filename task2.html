@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATM Cash Withdrawal</title>
+</head>
+<body>
+
+    <h1>ATM Cash Withdrawall</h1>
+
+    <script>
+
+        console.log("ATM Cash Withdrawal");
+        console.log("====================");
+
+let balance = 50000;
+
+do {
+    let input = prompt("Enter withdrawal amount or 0 to exit");
+
+    if (input == null || input == "0") {
+        alert("Thank You");
+        break;
+    }
+
+    let amount = Number(input);
+
+    if (isNaN(amount) || amount <= 0) {
+        alert("Invalid Amount");
+    }
+
+    else if (amount > balance) {
+        alert("Insufficient Balance");
+    }
+
+    else {
+        balance = balance - amount;
+
+        alert("Withdrawal Successful");
+        alert("Remaining Balance = Rs. " + balance);
+
+        console.log("Withdrawal Amount = " + amount);
+        console.log("Balance = " + balance);
+    }
+
+} while (balance > 0);
+
+if (balance == 0) {
+    alert("Your Account Balance is Zero");
+}
+
+console.log("Final Balance = " + balance);
+
+    </script>
+
+</body>
+</html>

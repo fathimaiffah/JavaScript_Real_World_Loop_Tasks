@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Attempt</title>
+</head>
+<body>
+    <h1>Login Attempt</h1>
+    <script>
+        console.log("Login Attempt");
+        console.log("=================");
+
+
+        let pin = "1234";
+        let maximumAttempt = 3;
+        let attempt = 0;
+
+do {
+    console.log("Enter PIN Number");
+
+    let pinValue = prompt("Enter your ATM PIN Number");
+
+    attempt++;
+
+    if (pinValue == pin) {
+        alert("Login Successful");
+        break;
+    }
+
+    else if (attempt < maximumAttempt) {
+        alert("PIN Number is Incorrect. Remaining Attempts = "
+            + (maximumAttempt - attempt));
+    }
+
+    else {
+        alert("Your Account is Blocked. Please Visit the Bank");
+      }
+ 
+    } while (attempt < maximumAttempt);
+
+     alert("Attempts Used = " + attempt);
+
+     </script>    
+</body>
+</html>

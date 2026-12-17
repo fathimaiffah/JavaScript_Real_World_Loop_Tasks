@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Table Management</title>
+</head>
+<body>
+
+    <h1>Restaurant Table Management</h1>
+
+    <script>
+
+        console.log("Restaurant Table Management");
+        console.log("===========================");
+
+        let totalTables = 10;
+        let occupiedCount = 0;
+        let freeCount = 0;
+
+for (let i = 1; i <= totalTables; i++) {
+
+    let status = prompt("Table " + i +
+                        " Enter occupied or available");
+
+    if (status == "occupied") {
+
+        console.log("Table " + i + " - Occupied");
+
+        occupiedCount++;
+    }
+
+    else if (status == "available") {
+
+        console.log("Table " + i + " - Available");
+
+        freeCount++;
+    }
+
+    else {
+
+        alert("Invalid Table Status");
+
+        i--;
+        continue;
+    }
+}
+
+    console.log("Total Tables = " + totalTables);
+    console.log("Occupied Tables = " + occupiedCount);
+    console.log("Free Tables = " + freeCount);
+
+    alert("Available Tables = " + freeCount);
+
+    </script>
+
+</body>
+</html>

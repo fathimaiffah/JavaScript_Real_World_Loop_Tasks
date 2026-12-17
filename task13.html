@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Form Validation</title>
+</head>
+<body>
+
+    <h1>Dynamic Form Validation</h1>
+
+    <script>
+
+        console.log("Dynamic Form Validation");
+        console.log("=======================");
+
+        let form = {
+            name: prompt("Enter Your Name"),
+            email: prompt("Enter Your Email"),
+            phone: prompt("Enter Your Phone Number"),
+            address: prompt("Enter Your Address"),
+            password: prompt("Enter Your Password")
+        };
+
+let missingCount = 0;
+
+for (let key in form) {
+
+    if (form[key] == null || form[key].trim() == "") {
+
+        alert(key + " is Required");
+
+        console.log(key + " - Missing");
+
+        missingCount++;
+    }
+
+    else {
+        console.log(key + " - Completed");
+    }
+}
+
+    if (missingCount == 0) {
+
+        alert("Form Submitted Successfully");
+    }
+
+    else {
+
+        alert("Please Fill All Required Fields");
+    }
+
+    console.log("Missing Fields = " + missingCount);
+
+    </script>
+
+</body>
+</html>

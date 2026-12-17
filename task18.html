@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bus Reservation System</title>
+</head>
+<body>
+
+    <h1>Bus Reservation System</h1>
+
+    <script>
+
+        console.log("Bus Reservation System");
+        console.log("======================");
+
+        let totalSeats = 40;
+        let bookedSeats = 0;
+        let availableSeats = 40;
+
+do {
+    let passengerName = prompt("Enter Passenger Name");
+
+    if (passengerName == null || passengerName == "exit") {
+
+        alert("Booking Closed");
+        break;
+    }
+
+    if (passengerName.trim() == "") {
+
+        alert("Enter Valid Passenger Name");
+        continue;
+    }
+
+    let tickets = Number(prompt("Enter Number of Tickets"));
+
+    if (isNaN(tickets) || tickets <= 0 || tickets % 1 != 0) {
+
+        alert("Invalid Ticket Quantity");
+    }
+
+    else if (tickets > availableSeats) {
+
+        alert("Not Enough Seats. Available Seats = "
+            + availableSeats);
+    }
+
+    else {
+
+        let firstSeat = bookedSeats + 1;
+
+        bookedSeats = bookedSeats + tickets;
+
+        availableSeats = totalSeats - bookedSeats;
+
+        alert("Booking Successful" +
+              "\nPassenger Name = " + passengerName +
+              "\nTickets = " + tickets +
+              "\nSeat Numbers = " + firstSeat + " to " + bookedSeats +
+              "\nAvailable Seats = " + availableSeats);
+
+        console.log("Passenger Name = " + passengerName);
+        console.log("Booked Tickets = " + tickets);
+        console.log("Available Seats = " + availableSeats);
+    }
+
+        } while (availableSeats > 0);
+
+        if (availableSeats == 0) {
+
+            alert("Bus is Full. Booking Closed");
+        }
+
+        console.log("Total Seats = " + totalSeats);
+        console.log("Booked Seats = " + bookedSeats);
+        console.log("Available Seats = " + availableSeats);
+
+    </script>
+
+</body>
+</html>

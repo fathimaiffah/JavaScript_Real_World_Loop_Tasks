@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Token System</title>
+</head>
+<body>
+
+    <h1>Hospital Token System</h1>
+
+    <script>
+
+        console.log("Hospital Token System");
+        console.log("=====================");
+
+       let token = 1;
+       let maximumToken = 100;
+
+do {
+    let patientName = prompt("Enter Patient Name or type exit");
+
+    if (patientName == null || patientName == "exit") {
+        alert("Token System Closed");
+        break;
+    }
+
+    if (patientName.trim() == "") {
+        alert("Enter Valid Patient Name");
+        continue;
+    }
+
+    alert("Patient Name = " + patientName +
+          "\nToken Number = " + token);
+
+    console.log("Patient Name = " + patientName);
+    console.log("Token Number = " + token);
+
+    token++;
+
+    } while (token <= maximumToken);
+
+    if (token > maximumToken) {
+        alert("All Tokens Issued");
+    }
+
+    console.log("Total Tokens Issued = " + (token - 1));
+
+    </script>
+
+</body>
+</html>
