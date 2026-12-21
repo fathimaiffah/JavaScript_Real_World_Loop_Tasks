@@ -14,22 +14,26 @@
         console.log("Employee ID Card Generator");
         console.log("==========================");
 
-       let maximumEmployee = 100;
+        let maximumEmployee = 100;
+        let result = "";
 
-      for (let i = 1; i <= maximumEmployee; i++) {
+        for (let i = 1; i <= maximumEmployee; i++) {
 
-           if (i < 10) {
-             console.log("EMP00" + i);
-         }
- 
-           else if (i < 100) {
-           console.log("EMP0" + i);
+    if (i < 10) {
+        result = result + "EMP00" + i + "\n";
+    }
+
+    else if (i < 100) {
+        result = result + "EMP0" + i + "\n";
     }
 
     else {
-        console.log("EMP" + i);
+        result = result + "EMP" + i + "\n";
     }
 }
+
+    console.log(result);
+    alert(result);
 
     </script>
 

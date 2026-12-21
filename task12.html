@@ -11,40 +11,39 @@
 
     <script>
 
-        console.log("Object Property Inspection");
-        console.log("==========================");
+       console.log("Object Property Inspection");
+       console.log("==========================");
 
-        let student = {
-            name: "Kumar",
-            age: 20,
-            course: "Full Stack Development",
-            city: "Colombo",
-            marks: 85
-        };
+let student = {
+    name: "Kumar",
+    age: 20,
+    course: "Full Stack Development",
+    city: "Colombo",
+    marks: 85
+};
 
-        console.log("Object Keys");
-        console.log("===========");
+let keys = "";
+let values = "";
+let pairs = "";
 
-        for (let key in student) {
+for (let key in student) {
 
-            console.log(key);
-        }
+    keys = keys + key + "\n";
 
-        console.log("Object Values");
-        console.log("=============");
+    values = values + student[key] + "\n";
 
-        for (let key in student) {
+    pairs = pairs + key + " = " + student[key] + "\n";
+}
 
-            console.log(student[key]);
-        }
+alert("Object Keys\n" + keys);
 
-        console.log("Key Value Pairs");
-        console.log("===============");
+alert("Object Values\n" + values);
 
-        for (let key in student) {
+alert("Key Value Pairs\n" + pairs);
 
-            console.log(key + " = " + student[key]);
-        }
+console.log(keys);
+console.log(values);
+console.log(pairs);
 
     </script>
 

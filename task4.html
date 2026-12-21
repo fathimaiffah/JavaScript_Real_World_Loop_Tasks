@@ -14,31 +14,35 @@
         console.log("Multiplex Seat Booking");
         console.log("======================");
 
-let totalSeats = 50;
-let booked = 0;
-let available = 0;
+    let totalSeats = 50;
+    let booked = 0;
+    let available = 0;
+    let result = "";
 
-let bookedSeats = [2, 5, 8, 10, 15, 20, 25, 30, 40, 45];
+    let bookedSeats = [2, 5, 8, 10, 15, 20, 25, 30, 40, 45];
 
-for (let i = 1; i <= totalSeats; i++) {
+    for (let i = 1; i <= totalSeats; i++) {
 
     if (bookedSeats.includes(i)) {
-        console.log("Seat " + i + " - Booked");
+
+        result = result + "Seat " + i + " - Booked\n";
         booked++;
     }
 
     else {
-        console.log("Seat " + i + " - Available");
+
+        result = result + "Seat " + i + " - Available\n";
         available++;
     }
 }
 
-console.log("======================");
-console.log("Total Seats = " + totalSeats);
-console.log("Booked Seats = " + booked);
-console.log("Available Seats = " + available);
+        alert(result);
 
-alert("Available Seats = " + available);
+        alert("Total Seats = " + totalSeats +
+            "\nBooked Seats = " + booked +
+            "\nAvailable Seats = " + available);
+
+        console.log(result);
 
     </script>
 
